@@ -112,7 +112,7 @@ A full-stack blogging platform built with the **MERN Stack**, designed to provid
 
 ### Tech Stack
 
-**MongoDB • Express.js • React.js • Node.js**
+**Mongo • Express.js • React.js • Node.js**
 
 ### Links
 
