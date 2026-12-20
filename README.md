@@ -97,6 +97,37 @@ A full-stack health platform that lets users track daily vitals, get an ML-drive
 
 ---
 
+## TrustLens AI — Intelligent Fraud Detection & Risk Analytics Platform
+
+A full-stack AI-powered fraud detection platform that combines machine learning, rule-based risk assessment, and explainable AI to identify suspicious financial transactions and provide actionable risk insights.
+
+### Features
+
+* ML-Based Transaction Fraud Detection using XGBoost
+* Hybrid Risk Scoring & Automated Risk Classification
+* Explainable AI with SHAP-Based Risk Factors
+* Transaction Monitoring & Risk Analytics Dashboard
+* Real-Time Fraud Alerts & Email Notifications
+* Automated High-Risk Transaction Blocking
+* JWT Authentication & Two-Factor Authentication
+* Secure User Profiles & Session Management
+
+### Tech Stack
+
+**React.js • Tailwind CSS • Node.js • Express.js • MongoDB • Python • FastAPI • XGBoost • SHAP**
+
+### Links
+
+<a href="https://github.com/Saurav-Pandit2005/TrustLens-AI">
+  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LIVE_DEMO_URL">
+  <img src="https://img.shields.io/badge/Live-Demo-3B82F6?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+---
+
 ## The Blog Hub | ( Articles – Podcasts – Resources ) 
 
 A full-stack blogging platform built with the **MERN Stack**, designed to provide a complete content publishing and management experience.
