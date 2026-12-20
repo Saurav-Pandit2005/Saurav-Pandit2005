@@ -122,7 +122,7 @@ A full-stack AI-powered fraud detection platform that combines machine learning,
   <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="YOUR_LIVE_DEMO_URL">
+<a href="https://trustlens-ai-x.vercel.app">
   <img src="https://img.shields.io/badge/Live-Demo-3B82F6?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
