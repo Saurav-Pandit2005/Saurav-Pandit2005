@@ -128,6 +128,36 @@ A full-stack AI-powered fraud detection platform that combines machine learning,
 
 ---
 
+## RaceRunner — GPS Running Tracker & Performance Analytics
+
+A Flutter-based Android application that tracks real-time running metrics, supports personalized distance goals, and provides running history and performance insights with offline storage and cloud synchronization.
+
+### Features
+
+* Real-Time GPS Tracking for Distance, Duration, Speed & Pace
+* Custom Distance Goals & Automatic Run Completion
+* Running History & Performance Statistics Dashboard
+* Guest Mode, Offline Storage & Cloud Synchronization
+* JWT Authentication & Personalized User Profiles
+* Formatted PDF Running Performance Reports
+* GitHub Actions Build Pipeline & Signed Android APK Release
+
+### Tech Stack
+
+**Flutter • Dart • Node.js • Express.js • MongoDB Atlas • Render • GitHub Actions**
+
+### Links
+
+<a href="https://github.com/Saurav-Pandit2005/RaceRunner">
+  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Saurav-Pandit2005/RaceRunner/releases/download/v1.0.0/RaceRunner-v1.0.0.apk">
+  <img src="https://img.shields.io/badge/Download%20APK-v1.0.0-C6F432?style=for-the-badge&logo=android&logoColor=0D0F12"/>
+</a>
+
+---
+
 ## The Blog Hub | ( Articles – Podcasts – Resources ) 
 
 A full-stack blogging platform built with the **MERN Stack**, designed to provide a complete content publishing and management experience.
