@@ -152,8 +152,8 @@ A Flutter-based Android application that tracks real-time running metrics, suppo
   <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://github.com/Saurav-Pandit2005/RaceRunner/releases/download/v1.0.0/RaceRunner-v1.0.0.apk">
-  <img src="https://img.shields.io/badge/Download%20APK-v1.0.0-C6F432?style=for-the-badge&logo=android&logoColor=0D0F12"/>
+<a href="https://github.com/Saurav-Pandit2005/RaceRunner/releases/download/v1.0.1/RaceRunner-v1.0.1.apk">
+  <img src="https://img.shields.io/badge/Download%20APK-v1.0.1-C6F432?style=for-the-badge&logo=android&logoColor=0D0F12"/>
 </a>
 
 ---
