@@ -239,8 +239,8 @@ A machine learning application that predicts house prices using a trained regres
   <img src="https://img.shields.io/badge/LeetCode-spandit2005-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="https://www.hackerrank.com/profile/spandit2005">
-  <img src="https://img.shields.io/badge/HackerRank-spandit2005-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+<a href="https://x.com/SauravPandit05">
+  <img src="https://img.shields.io/badge/X-SauravPandit05-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
 </div>
